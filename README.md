@@ -7,7 +7,7 @@
 
 Vamos nos conectar
 
-- Portfólio: https://sites.google.com/estudante.sesisenai.org.br/portifolio-henrique-da-silva?usp=sharing
+- Portfólio: https://henrique971.github.io/3B-portifolio/ 
 - Email: henriquehcr10@gmail.com
 
 
